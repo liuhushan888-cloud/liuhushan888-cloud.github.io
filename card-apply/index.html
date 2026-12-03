@@ -63,6 +63,19 @@
   }
   .en-title{margin:0 0 16px;font-size:15px;opacity:.88;letter-spacing:.04em}
   .lede{margin:0;font-size:15.5px;line-height:1.7;opacity:.95}
+  .free-now{
+    display:inline-block;
+    margin:0 0 14px;
+    background:var(--gold);
+    color:var(--teal-deep);
+    font-weight:700;
+    font-size:14px;
+    letter-spacing:.02em;
+    border-radius:999px;
+    padding:4px 12px;
+  }
+  .mail-line{margin:12px 0 0;font-size:14px;line-height:1.7}
+  .mail-line a{color:#f7f3e8;font-weight:700}
   .meta{
     margin:18px 0 0;
     display:flex;flex-wrap:wrap;gap:8px 16px;
@@ -179,8 +192,10 @@
   .note{margin:14px 0 0;color:var(--muted);font-size:13px;line-height:1.6}
   footer{
     max-width:560px;margin:0 auto;padding:0 16px 40px;
-    color:var(--muted);font-size:13px;text-align:center;
+    color:var(--muted);font-size:13px;text-align:center;line-height:1.7;
   }
+  footer p{margin:0 0 6px}
+  footer a{color:var(--teal);font-weight:700}
 </style>
 </head>
 <body>
@@ -189,11 +204,13 @@
       <p class="eyebrow">AI Business Card</p>
       <h1>申请 AI 名片</h1>
       <p class="en-title">Apply for an AI Business Card</p>
+      <p class="free-now">目前免费 · Currently free</p>
       <p class="lede">填写下面的资料，我们会为你制作一页可扫码查看的个人介绍。支持中英双语，也可以放视频和社交链接，内容随时可更新。</p>
       <div class="meta">
         <span>联系人 Contact：Amy</span>
         <a href="https://liuhushan888-cloud.github.io/" target="_blank" rel="noopener noreferrer">查看名片样例 · View sample</a>
       </div>
+      <p class="mail-line">中文：<a href="mailto:liuhushan77@qq.com">liuhushan77@qq.com</a><br />English: <a href="mailto:liuhushan888@gmail.com">liuhushan888@gmail.com</a></p>
     </div>
   </header>
   <main>
@@ -276,12 +293,16 @@
           <input type="checkbox" name="consent" value="yes" required />
           <span>我同意使用以上信息制作 AI 名片，并同意你们与我联系。<br /><span class="hint">I agree that this information may be used to create my AI business card and to contact me.</span></span>
         </label>
-        <button type="submit" id="submit-btn">提交申请 · Submit</button>
+        <button type="submit" id="submit-btn">申请免费制作 · Request a free card</button>
         <p class="note">提交后，资料和图片将发送到我们的邮箱，仅用于制作名片和与你联系。标有 <span class="req">*</span> 的为必填项。</p>
       </form>
     </div>
   </main>
-  <footer>联系人 Contact：Amy</footer>
+  <footer>
+    <p>目前免费 · Currently free</p>
+    <p>中文：<a href="mailto:liuhushan77@qq.com">liuhushan77@qq.com</a> · English: <a href="mailto:liuhushan888@gmail.com">liuhushan888@gmail.com</a></p>
+    <p>联系人 Contact：Amy</p>
+  </footer>
   <script>
   (function () {
     var MAX_TOTAL = 10 * 1024 * 1024;

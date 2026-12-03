@@ -243,6 +243,9 @@
   .step-num{font-size:13px;line-height:1.5;font-weight:500;color:var(--muted)}
   .step-title{display:inline;font-weight:600;font-size:14.5px;line-height:1.5;margin-inline-start:6px}
   .step-text{margin:2px 0 0;font-size:13.5px;line-height:1.65;color:var(--muted)}
+  .steps-free{margin:14px 0 0;font-size:14.5px;line-height:1.5;font-weight:600;color:var(--teal)}
+  .steps-apply{margin:8px 0 0;font-size:14.5px;line-height:1.5}
+  .steps-apply a{font-weight:700;color:var(--ink);text-decoration:none;border-bottom:2px solid var(--yellow)}
   @media (max-width:900px){
     .steps{grid-template-columns:1fr 1fr}
   }
@@ -480,6 +483,8 @@
           <li><span class="step-num">03</span><span class="step-title" data-i18n="step3Title">你点头</span><p class="step-text" data-i18n="step3Text">样稿合你心意、你点了头才会发布，不合意就再改。</p></li>
           <li><span class="step-num">04</span><span class="step-title" data-i18n="step4Title">被人找到</span><p class="step-text" data-i18n="step4Text">发布之后，人和 AI 都能找到这一页，上面写的是你确认过的事。</p></li>
         </ol>
+        <p class="steps-free" data-i18n="stepsFree">目前免费</p>
+        <p class="steps-apply"><a href="/card-apply/" data-i18n="footerSame">申请免费制作</a></p>
       </div>
     </section>
 
@@ -564,7 +569,7 @@
 <footer>
   <div class="wrap">
     <span data-i18n="footerLeft">Hushan · 檀香山，夏威夷 · Honolulu, Hawaii</span>
-    <a class="footer-same" href="https://docs.google.com/forms/d/1nXiE3tqF4NeZ9jNWWJpGkePz4Zq3EMSJy4-MzTq2A0w/viewform" target="_blank" rel="noopener noreferrer" data-i18n="footerSame">喜欢这个名片，我也要同款</a>
+    <a class="footer-same" href="/card-apply/" data-i18n="footerSame">申请免费制作</a>
   </div>
 </footer>
 
@@ -627,7 +632,8 @@
       step3Text: "样稿合你心意、你点了头才会发布，不合意就再改。",
       step4Title: "被人找到",
       step4Text: "发布之后，人和 AI 都能找到这一页，上面写的是你确认过的事。",
-      footerSame: "喜欢这个名片，我也要同款"
+      stepsFree: "目前免费",
+      footerSame: "申请免费制作"
     },
     "zh-TW": {
       title: "Hushan · 檀香山 — 匹克球 · 高爾夫 · 小號 · 用 AI 學英語",
@@ -685,7 +691,8 @@
       step3Text: "樣稿合你心意、你點了頭才會發布，不合意就再改。",
       step4Title: "被人找到",
       step4Text: "發布之後，人和 AI 都能找到這一頁，上面寫的是你確認過的事。",
-      footerSame: "喜歡這張名片，我也要同款"
+      stepsFree: "目前免費",
+      footerSame: "申請免費製作"
     },
     "en": {
       title: "Hushan · Honolulu — Pickleball · Golf · Trumpet · Learning English with AI",
@@ -743,7 +750,8 @@
       step3Text: "It is published only once the draft feels right to you and you've approved it. If it doesn't, it will be revised.",
       step4Title: "Be found",
       step4Text: "After it is published, people and AI can both find this page — with only what you have confirmed on it.",
-      footerSame: "Like this card, I want one too"
+      stepsFree: "Currently free",
+      footerSame: "Request a free card"
     },
     "es": {
       title: "Hushan · Honolulu — Pickleball · Golf · Trompeta · Inglés con IA",
@@ -801,7 +809,8 @@
       step3Text: "Solo se publica cuando el borrador te convence y das tu visto bueno. Si no te convence, se corrige.",
       step4Title: "Que te encuentren",
       step4Text: "Una vez publicada, la página la encuentran tanto las personas como la IA, y solo contiene lo que tú confirmaste.",
-      footerSame: "Me gusta esta tarjeta, quiero una igual"
+      stepsFree: "Actualmente es gratis",
+      footerSame: "Solicitar una tarjeta gratis"
     },
     "fr": {
       title: "Hushan · Honolulu — Pickleball · Golf · Trompette · Anglais avec l'IA",
@@ -859,7 +868,8 @@
       step3Text: "La page n'est publiée que lorsque la maquette vous convient et que vous avez donné votre accord. Sinon, elle est modifiée.",
       step4Title: "Être trouvé",
       step4Text: "Une fois publiée, la page est trouvée par les humains comme par l'IA — avec seulement ce que vous avez confirmé.",
-      footerSame: "Cette carte me plaît, j’en veux une pareille"
+      stepsFree: "Actuellement gratuit",
+      footerSame: "Demander une carte gratuite"
     },
     "de": {
       title: "Hushan · Honolulu — Pickleball · Golf · Trompete · Englisch mit KI",
@@ -917,7 +927,8 @@
       step3Text: "Veröffentlicht wird erst, wenn der Entwurf dir gefällt und du zugestimmt hast. Wenn nicht, wird er überarbeitet.",
       step4Title: "Gefunden werden",
       step4Text: "Nach der Veröffentlichung finden Menschen und KI diese Seite — mit nur dem, was du bestätigt hast.",
-      footerSame: "Diese Visitenkarte gefällt mir, ich möchte auch so eine"
+      stepsFree: "Derzeit kostenlos",
+      footerSame: "Kostenlose Karte anfragen"
     },
     "ja": {
       title: "Hushan · ホノルル — ピックルボール · ゴルフ · トランペット · AIで学ぶ英語",
@@ -975,7 +986,8 @@
       step3Text: "原稿に納得して、あなたが了承してから公開します。納得できなければ、修正します。",
       step4Title: "見つけてもらう",
       step4Text: "公開すれば、人にもAIにもこのページを見つけてもらえます。書かれているのは、あなたが確認したことだけです。",
-      footerSame: "この名刺が気に入りました、私も同じものが欲しいです"
+      stepsFree: "現在無料",
+      footerSame: "無料の名刺を申し込む"
     },
     "ko": {
       title: "Hushan · 호놀룰루 — 피클볼 · 골프 · 트럼펫 · AI로 배우는 영어",
@@ -1033,7 +1045,8 @@
       step3Text: "초안이 마음에 들고 당신이 승인해야 게시됩니다. 마음에 들지 않으면 다시 고칩니다.",
       step4Title: "찾히기",
       step4Text: "게시된 뒤에는 사람과 AI 모두 이 페이지를 찾을 수 있으며, 당신이 확인한 내용만 적혀 있습니다.",
-      footerSame: "이 명함이 마음에 들어요, 저도 같은 명함 원해요"
+      stepsFree: "현재 무료",
+      footerSame: "무료 명함 신청하기"
     },
     "pt": {
       title: "Hushan · Honolulu — Pickleball · Golfe · Trompete · Inglês com IA",
@@ -1091,7 +1104,8 @@
       step3Text: "Só é publicada quando a amostra lhe agradar e você aprovar. Se não agradar, será revista.",
       step4Title: "Seja encontrado",
       step4Text: "Depois de publicada, a página é encontrada por pessoas e pela IA — só com o que você confirmou.",
-      footerSame: "Gostei deste cartão, quero um igual"
+      stepsFree: "Atualmente grátis",
+      footerSame: "Solicitar um cartão grátis"
     },
     "ru": {
       title: "Hushan · Гонолулу — пиклбол · гольф · труба · английский с ИИ",
@@ -1149,7 +1163,8 @@
       step3Text: "Страница публикуется, только когда черновик вам понравится и вы дадите согласие. Если нет — его поправят.",
       step4Title: "Быть найденным",
       step4Text: "После публикации страницу находят и люди, и ИИ — и на ней только то, что вы подтвердили.",
-      footerSame: "Эта визитка мне нравится, хочу такую же"
+      stepsFree: "Сейчас бесплатно",
+      footerSame: "Запросить бесплатную визитку"
     },
     "ar": {
       title: "هوشان · هونولولو — بيكلبول · غولف · بوق · الإنجليزية مع الذكاء الاصطناعي",
@@ -1207,7 +1222,8 @@
       step3Text: "لا تُنشر الصفحة إلا عندما تعجبك المسودة وتوافق عليها. وإن لم تعجبك، تُعدَّل.",
       step4Title: "لِيتمّ العثور عليك",
       step4Text: "بعد النشر، يجد الناس والذكاء الاصطناعي هذه الصفحة، ولا يرد فيها إلا ما أكّدته.",
-      footerSame: "أعجبتني هذه البطاقة، أريد واحدة مثلها"
+      stepsFree: "مجاني حاليًا",
+      footerSame: "اطلب بطاقة مجانية"
     },
     "hi": {
       title: "Hushan · होनोलूलू — पिकलबॉल · गोल्फ़ · तुरही · AI से अंग्रेज़ी",
@@ -1265,7 +1281,8 @@
       step3Text: "यह तभी प्रकाशित होगा जब मसौदा आपको पसंद आए और आप स्वीकृति दें। पसंद न आए तो इसे फिर से सुधारा जाएगा।",
       step4Title: "खोजे जाएँ",
       step4Text: "प्रकाशित होने के बाद, लोग और AI दोनों इस पेज को खोज सकते हैं — इस पर केवल वही होगा जिसकी आपने पुष्टि की है।",
-      footerSame: "यह कार्ड पसंद आया, मुझे भी ऐसा ही चाहिए"
+      stepsFree: "फ़िलहाल मुफ़्त",
+      footerSame: "मुफ़्त कार्ड के लिए आवेदन करें"
     }
   };
   var currentLang = "zh-CN";
